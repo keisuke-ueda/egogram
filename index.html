@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>エゴグラム診断ゲーム</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section class="hero">
+  <img
+    src="image/top-img.png"
+    alt="エゴグラム診断ゲーム"
+    class="hero-image"
+  >
+</section>
+
+  <main class="container">
+
+    <!-- スタート -->
+    <section id="start" class="card">
+      <h2>診断スタート</h2>
+
+      <p>
+        全20問の簡単な質問です。<br>
+        深く考えすぎず直感で答えてください。
+      </p>
+
+      <button class="main-btn" id="startBtn">
+        診断をはじめる
+      </button>
+    </section>
+
+    <!-- クイズ -->
+    <section id="quiz" class="card hidden">
+
+      <div class="progress">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+
+      <div id="questionNumber" class="question-number"></div>
+
+      <div id="questionText" class="question"></div>
+
+      <div class="answers">
+
+        <button class="answer-btn" data-point="4">
+          とても当てはまる
+        </button>
+
+        <button class="answer-btn" data-point="3">
+          やや当てはまる
+        </button>
+
+        <button class="answer-btn" data-point="2">
+          どちらともいえない
+        </button>
+
+        <button class="answer-btn" data-point="1">
+          あまり当てはまらない
+        </button>
+
+        <button class="answer-btn" data-point="0">
+          まったく当てはまらない
+        </button>
+
+      </div>
+    </section>
+
+    <!-- 結果 -->
+    <section id="result" class="card result hidden">
+
+      <h2>診断結果</h2>
+
+      <img id="resultImage" src="" alt="診断画像">
+
+      <div id="resultType" class="result-type"></div>
+
+      <div id="resultDescription" class="description"></div>
+
+      <div class="score-list">
+        <div class="chart-box">
+          <canvas id="scoreChart" width="600" height="320"></canvas>
+        </div>
+      </div>
+
+      <button class="main-btn" id="restartBtn">
+        もう一度診断する
+      </button>
+
+      <a
+        id="shareBtn"
+        class="share-btn"
+        href=""
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <span class="share-icon">𝕏</span>
+        <span>結果をポストする</span>
+      </a>
+
+    </section>
+
+  </main>
+
+  <footer>
+    ※この診断は簡易診断です
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
